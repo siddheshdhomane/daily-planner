@@ -1,0 +1,174 @@
+/* ==========================================
+   Personal Life OS — CSS Variables Theme System
+   ========================================== */
+
+/* CSS Custom Properties — these are set/overridden by the JS theme system */
+:root {
+  --bg: #0f0f0f;
+  --bg-secondary: #18181b;
+  --bg-elevated: #202023;
+  --fg: #fafafa;
+  --muted: #a0a0a0;
+  --muted-soft: #505050;
+  --accent: #e8d5b6;
+  --accent-warm: #f2a95e;
+  --accent-bright: #fdfffc;
+  --border: #3a3a3c;
+  --danger: #ff5f57;
+  --success: #38bdf8;
+  --card: #252526;
+  --chart-blue: #3b82f6;
+  --chart-green: #10b981;
+  --chart-purple: #8b5cf6;
+  --chart-orange: #f59e0b;
+}
+
+/* Layout */
+.view-root {
+  min-height: 800px;
+  padding: 2rem;
+  display: none;
+}
+
+.view-root.active {
+  display: block;
+}
+
+.view-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  padding: 1rem;
+}
+
+/* ==========================================
+   Navigation
+   ========================================== */
+
+/* ==========================================
+   Theme Switcher & Theme Toggle
+   ========================================== */
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.theme-toggle-btn {
+  background: none;
+  border: none;
+  color: var(--muted);
+  font-size: 1.25rem;
+  cursor: pointer;
+  padding: 0.5rem;
+  border-radius: 8px;
+  transition: color 0.2s, background 0.2s;
+}
+
+.theme-toggle-btn:hover {
+  color: var(--accent);
+  background: var(--bg-elevated);
+}
+
+.theme-section {
+  padding: 1.5rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.theme-section:last-child {
+  border-bottom: none;
+}
+
+.theme-label {
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--muted);
+  margin-bottom: 1rem;
+}
+
+.theme-mode-selector {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.theme-mode-btn {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  color: var(--fg);
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.875rem;
+  transition: all 0.2s;
+}
+
+.theme-mode-btn:hover {
+  border-color: var(--accent);
+}
+
+.theme-mode-btn.active {
+  background: var(--accent);
+  color: var(--bg);
+  border-color: var(--accent);
+}
+
+.theme-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 0.75rem;
+}
+
+.theme-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1rem;
+  background: var(--card);
+  border: 2px solid var(--border);
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.theme-btn:hover {
+  border-color: var(--accent);
+  transform: translateY(-2px);
+}
+
+.theme-btn.active {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px var(--accent);
+}
+
+.theme-preview {
+  width: 48px;
+  height: 48px;
+  border-radius: 8px;
+  border: 2px solid var(--border);
+}
+
+.theme-name {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--fg);
+}
+
+.theme-modal {
+  max-width: 520px;
+  width: 95%;
+}
+
+.theme-modal .modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+}
+
+.theme-modal .modal-actions .btn-primary {
+  min-width: 100px;
+}

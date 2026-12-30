@@ -1,0 +1,17 @@
+{
+  "name": "Personal Life OS",
+  "short_name": "Life OS",
+  "description": "All-in-one personal lifestyle management application",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#111827",
+  "theme_color": "#2563eb",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}
